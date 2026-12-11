@@ -6,10 +6,13 @@ The story uses photographs of TikTok offices in Bellevue, Los Angeles, and New Y
 
 Character illustrations
 assets/player.webp: Original illustrated player character generated with OpenAI image generation for this project.
-assets/peer.webp: Original illustrated colleague representing Winnie, generated with OpenAI image generation without a portrait reference.
+assets/peer-v2.webp: Revised illustrated colleague representing Winnie, generated with OpenAI image generation from the original fictional character illustration. No portrait reference was used for Winnie.
 assets/mentor-jackie.webp: Illustrated Jackie character generated with OpenAI image generation using the avatar supplied by the researcher as a reference.
 
 The character illustrations are not photographs of the interviews.
+
+Team photograph
+assets/team-dinner-web.webp: Team dinner photograph supplied by Yohji Min, presented in the bibliography.
 
 Software
 inkjs 2.3.2: vendor/ink.js; license in vendor/INK-LICENSE.md.
