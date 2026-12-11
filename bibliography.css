@@ -1,0 +1,9 @@
+.bibliography-section h2 { margin-bottom: 24px; }
+.bibliography-list { list-style: none; padding: 0; margin: 0; }
+.bibliography-list li { margin: 0 0 26px; }
+.bibliography-citation { font-size: 16px; line-height: 1.8; margin: 0; padding-left: 24px; text-indent: -24px; overflow-wrap: anywhere; }
+.bibliography-role { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 6px 0 0; padding-left: 24px; }
+@media (max-width: 520px) {
+  .bibliography-citation { padding-left: 18px; text-indent: -18px; }
+  .bibliography-role { padding-left: 18px; }
+}

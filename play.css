@@ -1,0 +1,50 @@
+#game{height:100svh;min-height:560px}
+#game [hidden]{display:none!important}
+.chapter-opening{position:absolute;inset:76px 0 0;z-index:2;display:flex;align-items:center;justify-content:center;overflow-y:auto;background:#000b;color:#fff;padding:40px 32px}
+.opening-content{width:100%;max-width:760px;animation:chapter-arrival .3s ease-out}
+.opening-content h1{font-size:40px;line-height:1.25;margin:0 0 26px;font-weight:800;outline:none}
+.opening-text{font-size:22px;line-height:1.8;margin:0 0 32px;white-space:pre-line;overflow-wrap:anywhere}
+.opening-begin{font-size:16px;line-height:1.5;padding:12px 24px;min-height:48px;background:#e90b3b;color:#fff;font-weight:700;border-radius:3px}
+.opening-begin:hover{background:#c90833}
+@keyframes chapter-arrival{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.reduced-motion .opening-content{animation:none}
+@media(prefers-reduced-motion:reduce){.opening-content{animation:none}}
+#game .topbar{height:76px;padding:0 30px;display:grid;grid-template-columns:1fr auto 1fr;gap:28px;border-bottom:1px solid #ffffff24}
+#game .wordmark{font-size:23px;justify-self:start}
+#game .wordmark span{font-size:11px}
+#game .toolbar{justify-self:end}
+#game .chapter-rail{position:static;display:flex;align-items:center;gap:12px;min-width:0;max-width:none;background:none;border:0;box-shadow:none;padding:0;color:#fff;white-space:nowrap}
+#game #chapter-kicker{font-size:13px;color:#fff;font-weight:normal}
+#game .dialogue-dock{max-width:1040px;width:calc(100% - 64px);bottom:22px}
+#game .dialogue{min-height:0;padding:18px 26px 14px;background:#fffefbf2;border-top-width:3px}
+#game .dialogue p{font-size:22px;line-height:1.5;min-height:66px;margin:12px 0 16px;max-width:none;max-height:40svh;overflow-y:auto;overflow-wrap:anywhere;white-space:pre-line;scrollbar-width:thin}
+#game.choosing .dialogue p{max-height:22svh}
+#game .choices{max-height:28svh;overflow-y:auto;scrollbar-width:thin}
+#game .choice{flex-shrink:0;overflow-wrap:anywhere}
+#game .dialogue-footer{padding-top:10px;gap:16px}
+#game .continue{margin-left:auto}
+#game .choices{width:620px;margin-bottom:14px}
+#game .choice{padding:12px 18px;min-height:50px}
+html[lang="zh-CN"] #game .wordmark{font-size:24px}
+html[lang="zh-CN"] #game .dialogue p{font-size:22px;line-height:1.55}
+html.large-text #game .dialogue p{font-size:26px}
+@media(max-width:1000px){#game .topbar{gap:14px;padding-inline:22px}#game .toolbar .tool span{display:none}#game .toolbar .tool:first-child{border:0}#game .wordmark{font-size:22px}}
+@media(max-width:700px){
+  .chapter-opening{top:102px;padding:28px 24px}
+  .opening-content h1{font-size:30px;margin-bottom:20px}
+  .opening-text{font-size:18px;line-height:1.75;margin-bottom:26px}
+  #game .topbar{height:102px;grid-template-columns:1fr auto;grid-template-rows:58px 32px;column-gap:12px;row-gap:0;padding:0 16px 12px}
+  #game .wordmark{font-size:20px}#game .wordmark span{font-size:10px;margin-top:5px}
+  html[lang="zh-CN"] #game .wordmark{font-size:22px}
+  #game .toolbar{grid-column:2;grid-row:1;gap:1px}
+  #game .chapter-rail{grid-column:1 / -1;grid-row:2;justify-self:start;gap:10px}
+  #game #chapter-kicker{font-size:13px;color:#dbe7df}
+  #game .dialogue-dock{width:calc(100% - 24px);bottom:max(12px,env(safe-area-inset-bottom))}
+  #game .dialogue{padding:16px 18px 12px}
+  #game .dialogue p,html[lang="zh-CN"] #game .dialogue p{font-size:19px;line-height:1.55;min-height:89px;margin:12px 0 14px}
+  html.large-text #game .dialogue p,html[lang="zh-CN"].large-text #game .dialogue p{font-size:22px}
+  #game .choices{width:100%;gap:8px;margin-bottom:10px}#game .choice{padding:12px 13px;font-size:15px;min-height:50px}
+  #game .portrait{bottom:195px}#game .portrait[data-role="peer"] figcaption,#game .portrait[data-role="mentor"] figcaption{bottom:145px}
+}
+@media(max-height:650px) and (min-width:701px){#game .topbar{height:64px}#game .dialogue p,html[lang="zh-CN"] #game .dialogue p{font-size:20px;min-height:56px}#game .dialogue-dock{bottom:14px}#game .dialogue{padding:14px 22px 10px}}
+@media(max-height:650px) and (min-width:701px){.chapter-opening{top:64px;padding-block:24px}.opening-content h1{font-size:32px;margin-bottom:18px}.opening-text{font-size:20px;line-height:1.6;margin-bottom:22px}}

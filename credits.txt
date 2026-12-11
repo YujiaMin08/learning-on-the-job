@@ -1,0 +1,16 @@
+Learning on the job
+Visual assets and software credits
+
+Office photography
+The story uses photographs of TikTok offices in Bellevue, Los Angeles, and New York as visual settings. The full image sources and photographer credits are listed in assets/photos/credits.txt. Copyright remains with the respective rights holders.
+
+Character illustrations
+assets/player.webp: Original illustrated player character generated with OpenAI image generation for this project.
+assets/peer.webp: Original illustrated colleague representing Winnie, generated with OpenAI image generation without a portrait reference.
+assets/mentor-jackie.webp: Illustrated Jackie character generated with OpenAI image generation using the avatar supplied by the researcher as a reference.
+
+The character illustrations are not photographs of the interviews.
+
+Software
+inkjs 2.3.2: vendor/ink.js; license in vendor/INK-LICENSE.md.
+Lucide 0.468.0: vendor/lucide.js; license in vendor/LUCIDE-LICENSE.txt.

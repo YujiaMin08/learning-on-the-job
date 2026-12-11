@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="An interview-based interactive story about internship learning, mentorship, and AI. A CFS388 project by Yohji Min.">
+  <title>Learning on the job · The story</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230b0b0d'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='42' fill='white'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="play.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="bibliography.css">
+  <link rel="preload" as="image" href="assets/arrival.webp">
+  <script defer src="vendor/ink.js"></script>
+  <script defer src="vendor/lucide.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="content-zh.js"></script>
+  <script defer src="story.js"></script>
+  <script defer src="editor-data.js"></script>
+  <script defer src="draft-copy.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main id="game" aria-label="Learning on the job">
+    <div class="world" id="world" aria-hidden="true"></div>
+    <div class="world world-buffer" id="world-buffer" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="wordmark" href="index.html" id="brand" title="Project overview">Learning on the job<span>A CFS388 project · Yohji Min</span></a>
+      <div class="chapter-rail" aria-label="Story progress"><span id="chapter-count">CHAPTER 1 / 4</span><span id="chapter-kicker">HIRING</span><span id="chapter-name" class="sr-only">Experience is a beginning.</span><div id="chapter-ticks" hidden aria-hidden="true"></div></div>
+      <nav class="toolbar" aria-label="Story tools">
+        <button class="tool" data-action="notebook" title="Field notebook" aria-label="Field notebook"><i data-lucide="notebook-pen"></i><span>Field notebook</span></button>
+        <button class="tool icon-only" data-action="history" title="Dialogue history" aria-label="Dialogue history"><i data-lucide="history"></i></button>
+        <button class="tool icon-only" data-action="saves" title="Save and load" aria-label="Save and load"><i data-lucide="save"></i></button>
+        <button class="tool icon-only" data-action="settings" title="Settings" aria-label="Settings"><i data-lucide="settings-2"></i></button>
+      </nav>
+    </header>
+    <section class="chapter-opening" id="chapter-opening" aria-labelledby="opening-title" hidden>
+      <div class="opening-content">
+        <h1 id="opening-title" data-story-copy tabindex="-1"></h1>
+        <p class="opening-text" id="opening-text" data-story-copy></p>
+        <button class="opening-begin" id="opening-begin">Enter chapter</button>
+      </div>
+    </section>
+    <figure class="portrait" id="portrait" hidden><img src="assets/player.webp" alt="Fictional illustrated intern holding a notebook" draggable="false"><figcaption>You</figcaption></figure>
+    <figure class="portrait" id="portrait-secondary" hidden><img src="assets/mentor-jackie.webp" alt="Jackie" draggable="false"><figcaption>Jackie</figcaption></figure>
+    <div class="dialogue-dock">
+      <div class="choices" id="choices" role="group" aria-label="Your choice"></div>
+      <section class="dialogue" aria-label="Current dialogue">
+        <div class="speaker-row"><span class="speaker" id="speaker">Before you join</span><span class="evidence-label" id="evidence-label">Authored scene</span></div>
+        <p id="dialogue-text" data-story-copy tabindex="0"></p>
+        <div class="dialogue-footer"><button class="back-button" id="back" title="Previous dialogue" aria-label="Previous dialogue"><i data-lucide="undo-2"></i></button><button class="evidence-button" id="evidence-button"><i data-lucide="bookmark"></i><span>Interview note</span></button><button class="continue" id="continue">Continue</button></div>
+      </section>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title"><div class="panel-header"><div><span class="eyebrow" id="panel-eyebrow">FIELD NOTES</span><h1 id="panel-title">Notebook</h1></div><button class="close-panel icon-only" id="close-panel" title="Close" aria-label="Close"><i data-lucide="x"></i></button></div><div id="panel-nav"></div><div id="panel-body" class="panel-body"></div></dialog>
+  <noscript><article class="no-script"><h1>Learning on the job</h1><p>This interactive story needs JavaScript. The complete research text is also available in <a href="study.html">the reading edition</a>.</p></article></noscript>
+</body>
+</html>
